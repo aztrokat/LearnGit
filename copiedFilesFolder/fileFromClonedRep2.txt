@@ -1,0 +1,2 @@
+This text file has been created via cloned repository.
+This is a copy of fileFromClonedRep.txt. I moved it to this folder.
